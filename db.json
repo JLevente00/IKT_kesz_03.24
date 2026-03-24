@@ -1,0 +1,154 @@
+npm install -g json-server
+json-server --watch db.json --port 3000
+{
+  "felhasznalok": [
+    {
+      "id": "1",
+      "nev": "Kiss János",
+      "email": "kiss.janos@email.com",
+      "jelszo": "12345678"
+    },
+    {
+      "id": "2",
+      "nev": "Tóth Anna",
+      "email": "toth.anna@email.com",
+      "jelszo": "12345678"
+    },
+    {
+      "id": "3",
+      "nev": "Nagy Péter",
+      "email": "nagy.peter@email.com",
+      "jelszo": "12345678"
+    },
+    {
+      "id": "MlYetEPH130",
+      "nev": "Magi",
+      "email": "magi@gmail.com",
+      "jelszo": "Magi0000"
+    },
+    {
+      "id": "t85kEdxrf2U",
+      "nev": "sds",
+      "email": "asd@",
+      "jelszo": "asdasd12"
+    }
+  ],
+  "termekek": [
+    {
+      "id": "1",
+      "nev": "Laptop",
+      "ikon": "💻",
+      "vetelar": 300,
+      "eladasiAr": 400
+    },
+    {
+      "id": "2",
+      "nev": "Telefon",
+      "ikon": "📱",
+      "vetelar": 200,
+      "eladasiAr": 280
+    },
+    {
+      "id": "3",
+      "nev": "Tablet",
+      "ikon": "📟",
+      "vetelar": 250,
+      "eladasiAr": 350
+    },
+    {
+      "id": "4",
+      "nev": "Fejhallgató",
+      "ikon": "🎧",
+      "vetelar": 100,
+      "eladasiAr": 150
+    }
+  ],
+  "kereskedok": [
+    {
+      "id": "1",
+      "nev": "Kisvállalkozó",
+      "ikon": "👨‍💼",
+      "alkukepesseg": 3,
+      "turelem": 100,
+      "tipus": "elado"
+    },
+    {
+      "id": "2",
+      "nev": "Nagykereskedő",
+      "ikon": "🏢",
+      "alkukepesseg": 2,
+      "turelem": 80,
+      "tipus": "elado"
+    },
+    {
+      "id": "3",
+      "nev": "Magánszemély",
+      "ikon": "👤",
+      "alkukepesseg": 4,
+      "turelem": 120,
+      "tipus": "elado"
+    },
+    {
+      "id": "4",
+      "nev": "Viszonteladó",
+      "ikon": "🔄",
+      "alkukepesseg": 3,
+      "turelem": 90,
+      "tipus": "vetel"
+    },
+    {
+      "id": "5",
+      "nev": "Gyűjtő",
+      "ikon": "📦",
+      "alkukepesseg": 2,
+      "turelem": 70,
+      "tipus": "vetel"
+    }
+  ],
+  "jatekKonfig": {
+    "startPenz": 5000,
+    "maxRaktar": 20,
+    "alkuEmel": 50,
+    "alkuCsokkent": 30,
+    "turelemCsokkenes": 20,
+    "minVetelAr": 10
+  },
+  "szinek": [
+    {
+      "id": "1",
+      "szin": "#667eea"
+    },
+    {
+      "id": "2",
+      "szin": "#764ba2"
+    },
+    {
+      "id": "3",
+      "szin": "#3fc979"
+    },
+    {
+      "id": "4",
+      "szin": "#f59e0b"
+    },
+    {
+      "id": "5",
+      "szin": "#ef4444"
+    },
+    {
+      "id": "6",
+      "szin": "#8b5cf6"
+    },
+    {
+      "id": "7",
+      "szin": "#ec489a"
+    }
+  ],
+  "aktivFelhasznalok": [
+    {
+      "id": "m2yJNwNQYXk",
+      "nev": "sds",
+      "email": "asd@",
+      "bejelentkezesIdo": "2026-03-24T19:07:13.978Z"
+    }
+  ]
+}
